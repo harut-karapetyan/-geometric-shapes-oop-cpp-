@@ -20,3 +20,12 @@
 ## Հեղինակ
 
 Harut Karapetyan
+
+## Build and Run
+
+Open the project folder in an MSYS2 UCRT64 terminal, then run:
+
+```bash
+g++ -std=c++17 -Wall -Wextra -pedantic main.cpp -o shapes.exe
+./shapes.exe
+```
